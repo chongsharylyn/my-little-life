@@ -1,4 +1,4 @@
-My Little Life — V3.0 Smart Life
+My Little Life — V3.0.1 Smart Life
 Base: MyLittleLife V2.4.15 (offline PWA)
 
 UPDATE
@@ -69,3 +69,5 @@ legacy food/tax preservation, import conversion, duplicate suppression,
 save-only, and snapshot/spending/repaid-card computation.
 A live iOS/Safari or real-device install was not tested in this environment.
 Please check your backup and your first real check-in before relying on it.
+
+V3.0.1: Smart Import uses equal-width/equal-height Date and Meal controls and editable food names; renamed entries are used in both diary and custom food database.
